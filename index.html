@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Better Dogs</title>
+<meta name="claude:search" content="One-page website for Better Dogs, an unreleased Minecraft Bedrock add-on that teaches tamed wolves to stay home, fetch, answer a whistle and swim. Visitors press command buttons and watch a small blocky dog act them out on a floating island at sunset. Also called a landing page or product page.">
+<meta name="description" content="Better Dogs is an add-on in development for Minecraft Bedrock. Tamed wolves guard a home, fetch drops, answer a whistle and swim beside you.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffae7a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Better Dogs">
+<meta property="og:description" content="Tell your dog to stay home. An add-on in development for Minecraft Bedrock.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><use href="#dog"/></svg>
+    Better Dogs
+  </a>
+  <nav aria-label="Main">
+    <a href="#features">Features</a>
+    <a href="#menu">Commands</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="scene" role="img" aria-label="Illustration: a blocky dog with a red collar stands beside its owner on a small island at sunset, with a cabin, a chest, a tree and a pond."></canvas>
+  <div class="pitch">
+    <h1>Tell your dog to stay home.</h1>
+    <p>Better Dogs is an add-on for Minecraft Bedrock that gives tamed wolves a home to guard and jobs to do. It’s still in development, so there’s no download yet.</p>
+    <div class="try" id="try" hidden>
+      <h2>Try it on Biscuit</h2>
+      <div class="buttons">
+        <button type="button" data-do="stay">Stay home</button>
+        <button type="button" data-do="fetch">Fetch drops</button>
+        <button type="button" data-do="whistle">Blow the whistle</button>
+        <button type="button" data-do="swim">Go for a swim</button>
+      </div>
+      <p id="said" role="status">Biscuit is following you</p>
+    </div>
+  </div>
+  <small>Illustration, not a game screenshot.</small>
+</section>
+
+<section class="features" id="features">
+  <div class="home">
+    <div>
+      <h2>A home it actually guards</h2>
+      <p class="big">8 blocks</p>
+      <p>Pick a spot and choose “Set home here”. Your dog wanders up to 8 blocks from it and attacks hostile mobs that come close. It leaves creepers alone, for the sake of your walls.</p>
+      <p>Out exploring together? Choose “Stay home” and it pops straight back, as long as you’re in the same dimension.</p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 210 170" role="img" aria-label="Map drawn to scale: a circle 8 blocks in radius around the dog’s home, with a zombie at the edge and the dog turning toward it.">
+        <defs>
+          <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+            <rect width="10" height="10" fill="#79ab4b"/><path d="M10 0H0V10" fill="none" stroke="#6b9c40"/>
+          </pattern>
+        </defs>
+        <rect width="210" height="170" fill="url(#grid)"/>
+        <path d="M0 120h30v10h20v20h10v20H0z" fill="#5fb3c4"/>
+        <circle cx="105" cy="85" r="80" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/>
+        <path d="M80 45h40v30H80z" fill="#8f4a34"/><path d="M80 45h40v15H80z" fill="#b5634a"/>
+        <path d="M105 85h80" stroke="#3a1b3f" stroke-width="1.5"/><path d="M105 82v6M185 82v6" stroke="#3a1b3f" stroke-width="1.5"/>
+        <circle cx="105" cy="85" r="3.5" fill="#cf2a24"/>
+        <text x="146" y="80" text-anchor="middle">8 blocks</text>
+        <text x="105" y="99" text-anchor="middle">home</text>
+        <svg x="118" y="106" width="24" height="24" viewBox="0 0 32 32"><use href="#dog"/></svg>
+        <path d="M161 137h12v12h-12z" fill="#3f6b4a"/><path d="M163 141h3v3h-3zM168 141h3v3h-3z" fill="#1d2f22"/>
+        <text x="167" y="159" text-anchor="middle">zombie</text>
+      </svg>
+      <figcaption>Drawn to scale: 1 square is 1 block.</figcaption>
+    </figure>
+  </div>
+
+  <ul class="jobs">
+    <li>
+      <h3>Fetch drops</h3>
+      <p class="big">24 blocks</p>
+      <p>Your dog collects loose items up to 24 blocks around you and drops the lot at your feet.</p>
+    </li>
+    <li>
+      <h3>Fetch from a chest</h3>
+      <p class="big">1 meat</p>
+      <p>Mark a supply chest once. Then ask for what’s in it from anywhere in that dimension. Each trip costs 1 piece of meat.</p>
+    </li>
+    <li>
+      <h3>Dog Whistle</h3>
+      <p class="big">Every dog</p>
+      <p>Craft it from 1 iron ingot and 1 bone. It calls all your loaded dogs, plus up to 5 you left far away.</p>
+    </li>
+    <li>
+      <h3>Swim together</h3>
+      <p class="big">Endless air</p>
+      <p>Dogs that are following you dive when you dive, and they don’t drown while they swim with you.</p>
+    </li>
+  </ul>
+</section>
+
+<section class="menu" id="menu">
+  <div>
+    <h2>One gesture to learn</h2>
+    <ol>
+      <li><b>Tame a wolf</b> with bones, same as always.</li>
+      <li><b>Sneak and interact</b> with it. The command menu opens.</li>
+      <li><b>Pick a command.</b> A short message tells you what your dog is up to.</li>
+    </ol>
+    <p>A plain interact still makes your dog sit or stand. Only the owner can open the menu.</p>
+  </div>
+  <figure>
+    <div class="panel">
+      <p class="name">Biscuit</p>
+      <p>Mode: Following</p>
+      <ul>
+        <li>Fetch drops</li><li>Fetch from chest</li><li>Stay home</li>
+        <li>Set home here</li><li>Change supply chest</li><li>Cancel</li>
+      </ul>
+    </div>
+    <figcaption>The menu for a dog with a home and a supply chest. Styling here is ours, not the game’s.</figcaption>
+  </figure>
+</section>
+
+<section class="questions" id="questions">
+  <h2>Questions</h2>
+  <dl>
+    <div><dt>Can I download it?</dt><dd>Not yet. Better Dogs is still being built and playtested, and there’s no release date.</dd></div>
+    <div><dt>Which Minecraft is it for?</dt><dd>Bedrock Edition. It’s been playtested on Windows so far. There’s no Java version.</dd></div>
+    <div><dt>Will it work on Switch?</dt><dd>We haven’t tested that yet. A Switch can’t import add-on files itself, so you’d join a Realm or world that already has Better Dogs.</dd></div>
+    <div><dt>What about dogs I’ve already tamed?</dt><dd>They get the new commands too, and start out following you.</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <p class="brand">Better Dogs</p>
+  <p>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+  <a href="#top">Back to top</a>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="dog" viewBox="0 0 32 32">
+    <path d="M5 3h6v6H5zM21 3h6v6h-6z" fill="#96633f"/>
+    <path d="M5 7h22v17H5z" fill="#f3ebe2"/>
+    <path d="M5 7h22v5h-8v3h-6v-3H5z" fill="#bd865a"/>
+    <path d="M8 14h4v4H8zM20 14h4v4h-4z" fill="#3a1b3f"/>
+    <path d="M12 17h8v7h-8z" fill="#fffaf4"/><path d="M14 17h4v3h-4z" fill="#3a1b3f"/>
+    <path d="M7 24h18v5H7z" fill="#cf2a24"/><path d="M14 26h4v4h-4z" fill="#ffd257"/>
+  </symbol>
+</svg>
+<script src="scene.js"></script>
+</body>
+</html>
